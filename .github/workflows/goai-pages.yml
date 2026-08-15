@@ -2,7 +2,7 @@ name: Deploy GOAI Demo to GitHub Pages
 
 on:
   push:
-    branches: [goai-agent-mvp]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
